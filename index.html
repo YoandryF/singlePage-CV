@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos SEO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="CV de Yoandry Freire Pérez - Desarrollador Full Stack con experiencia en Symfony, Laravel, Angular, APIs RESTful y GraphQL">
+    <meta name="keywords"
+          content="desarrollador full stack, Symfony, Laravel, Angular, APIs RESTful, GraphQL, PHP, JavaScript, Docker, MySQL, PostgreSQL">
+    <meta name="author" content="Yoandry Freire Pérez">
+
+    <!-- Etiquetas Open Graph para redes sociales -->
+    <meta property="og:title" content="CV - Yoandry Freire Pérez | Desarrollador Full Stack">
+    <meta property="og:description"
+          content="Desarrollador Full Stack con 8+ años de experiencia en Symfony, Laravel, Angular, APIs RESTful y GraphQL">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yoandryfreire.dev">
+    <meta property="og:image" content="https://yoandryfreire.dev/images/profile.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon"
+          href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💼</text></svg>"
+          type="image/svg+xml">
+
+    <title>CV - Yoandry Freire Pérez | Desarrollador Full Stack</title>
+
+    <style>
+        /* Estilos mejorados para el CV */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --light-bg: #f8f9fa;
+            --text-color: #333;
+            --border-color: #e0e0e0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: var(--light-bg);
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid var(--border-color);
+            flex-wrap: wrap;
+        }
+
+        .personal-info {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .contact-info {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+            color: var(--primary-color);
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            margin: 25px 0 15px;
+            color: var(--secondary-color);
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 5px;
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            margin: 20px 0 10px;
+            color: var(--primary-color);
+        }
+
+        h4 {
+            font-size: 1.1rem;
+            margin: 15px 0 8px;
+            color: var(--primary-color);
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .contact-details p {
+            margin: 0;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        .job, .education-item {
+            margin-bottom: 25px;
+            padding: 15px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .job-title, .education-title {
+            font-weight: bold;
+            margin-bottom: 5px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .job-period, .education-period {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-bottom: 10px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .skill-category {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .skill-category h4 {
+            margin-top: 0;
+            color: var(--secondary-color);
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .skill-tag {
+            background-color: #e8f4fc;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.9rem;
+        }
+
+        .language-list {
+            display: flex;
+            gap: 20px;
+            margin-top: 10px;
+        }
+
+        .language-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .language-level {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid var(--border-color);
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+
+            .personal-info, .contact-info {
+                width: 100%;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .job-title, .education-title {
+                flex-direction: column;
+            }
+
+            .skills-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media print {
+            body {
+                max-width: 100%;
+                padding: 10px;
+                background-color: white;
+            }
+
+            .job, .education-item, .skill-category {
+                box-shadow: none;
+                border: 1px solid var(--border-color);
+            }
+
+            footer {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="personal-info">
+        <h1>Yoandry Freire Pérez</h1>
+        <p><strong>Desarrollador Full Stack</strong></p>
+    </div>
+    <div class="contact-info">
+        <div class="contact-details">
+            <p><strong>Teléfono:</strong> +53 51001508</p>
+            <p><strong>Email:</strong> yoandryfreireperez@gmail.com</p>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section id="skills">
+        <h2>Habilidades Técnicas</h2>
+        <div class="skills-container">
+            <div class="skill-category">
+                <h4>Backend</h4>
+                <div class="skill-tags">
+                    <span class="skill-tag">Symfony</span>
+                    <span class="skill-tag">Laravel</span>
+                    <span class="skill-tag">PHP</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">APIs Restful</span>
+                    <span class="skill-tag">GraphQL</span>
+                    <span class="skill-tag">Kafka</span>
+                    <span class="skill-tag">Redis</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h4>Frontend</h4>
+                <div class="skill-tags">
+                    <span class="skill-tag">ExtJS</span>
+                    <span class="skill-tag">Bootstrap</span>
+                    <span class="skill-tag">Angular</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">HTML</span>
+                    <span class="skill-tag">CSS</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h4>Bases de Datos</h4>
+                <div class="skill-tags">
+                    <span class="skill-tag">MySQL</span>
+                    <span class="skill-tag">PostgreSQL</span>
+                    <span class="skill-tag">Oracle</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h4>Herramientas</h4>
+                <div class="skill-tags">
+                    <span class="skill-tag">GitHub</span>
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">SVN</span>
+                    <span class="skill-tag">Docker</span>
+                    <span class="skill-tag">Postman</span>
+                    <span class="skill-tag">Grafana</span>
+                </div>
+            </div>
+
+            <div class="skill-category">
+                <h4>Habilidades Personales</h4>
+                <div class="skill-tags">
+                    <span class="skill-tag">Trabajo en equipo</span>
+                    <span class="skill-tag">Adaptabilidad</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="languages">
+        <h2>Idiomas</h2>
+        <div class="language-list">
+            <div class="language-item">
+                <strong>Español</strong>
+                <span class="language-level">Nativo</span>
+            </div>
+            <div class="language-item">
+                <strong>Inglés</strong>
+                <span class="language-level">Básico</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Educación</h2>
+        <article class="education-item">
+            <h3 class="education-title">Universidad de las Ciencias Informáticas</h3>
+            <p class="education-period">2012 - 2017</p>
+            <p><strong>Ingeniería en Ciencias Informáticas</strong></p>
+        </article>
+    </section>
+
+    <section id="experience">
+        <h2>Experiencia Laboral</h2>
+
+        <article class="job">
+            <h3 class="job-title">
+                <span>Desarrollador Frontend - Sistema Finz</span>
+                <span>DEFONTANA | 2025 - Actualidad</span>
+            </h3>
+            <ul>
+                <li>Diseño e implementación de interfaces interactivas y responsivas para el sistema Finz</li>
+                <li>Enfoque en resolver requerimientos específicos de clientes y garantizar integración eficiente con
+                    servicios backend
+                </li>
+                <li>Integración de APIs REST externas y conexión con APIs GraphQL internas</li>
+            </ul>
+            <p><strong>Tecnologías:</strong> Angular, Git, Bootstrap, APIs RESTful, JSON, GraphQL</p>
+        </article>
+
+        <article class="job">
+            <h3 class="job-title">
+                <span>Desarrollador Web - DVA Entregas</span>
+                <span>DVA Multiservices Corp. | Sept. 2025 - Actualidad</span>
+            </h3>
+            <ul>
+                <li>Diseño e implementación de funcionalidades e interfaces interactivas y responsivas</li>
+                <li>Enfoque en resolver requerimientos específicos de clientes</li>
+            </ul>
+            <p><strong>Tecnologías:</strong> Symfony, Git, Bootstrap, JSON</p>
+        </article>
+
+        <article class="job">
+            <h3 class="job-title">
+                <span>Desarrollador Web - Sistema TKC</span>
+                <span>Treew | 2022 - 2025</span>
+            </h3>
+            <ul>
+                <li>Desarrollo FullStack con Symfony, MySQL, Redis, y Kafka</li>
+                <li>Implementación de APIs RESTful y consumo de GraphQL</li>
+                <li>Monitoreo de métricas con Grafana y control de versiones con GitHub</li>
+                <li>Automatización de tareas con Python</li>
+                <li>Uso de WebSocket para notificaciones y actualizaciones dinámicas en tiempo real</li>
+            </ul>
+            <p><strong>Tecnologías:</strong> Symfony, MySQL, Redis, Kafka, GraphQL, Python, WebSocket, Grafana, GitHub
+            </p>
+        </article>
+
+        <article class="job">
+            <h3 class="job-title">
+                <span>Desarrollador Web - Sistema GINA</span>
+                <span>Universidad de las Ciencias Informáticas UCI | 2017 - 2023</span>
+            </h3>
+            <ul>
+                <li>Implementación de APIs REST: Diseñé y desarrollé APIs RESTful para la integración de servicios
+                    backend
+                </li>
+                <li>Consumo de APIs REST: Integré APIs REST externas</li>
+                <li>Diseño e implementación de interfaces: Desarrollé interfaces de usuario (UI) utilizando el framework
+                    ExtJS
+                </li>
+                <li>Desarrollo de componentes personalizados: Creé componentes reutilizables y dinámicos en ExtJS</li>
+            </ul>
+            <p><strong>Tecnologías:</strong> Symfony, ExtJs, Oracle, Docker, SVN, RESTful APIs, JSON, XML</p>
+        </article>
+
+        <article class="job">
+            <h3 class="job-title">
+                <span>Desarrollador Web - Sistema VUA</span>
+                <span>Universidad de las Ciencias Informáticas UCI | 2017 - 2023</span>
+            </h3>
+            <ul>
+                <li>Implementación de APIs REST: Diseñé y desarrollé APIs RESTful para la integración de servicios
+                    backend
+                </li>
+                <li>Consumo de APIs REST: Integré APIs REST externas</li>
+            </ul>
+            <p><strong>Tecnologías:</strong> Symfony, Bootstrap, Oracle, Docker, SVN, RESTful APIs, JSON</p>
+        </article>
+    </section>
+</main>
+
+<footer>
+    <p>CV actualizado - 2025</p>
+</footer>
+</body>
+</html>
