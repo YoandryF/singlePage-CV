@@ -2,6 +2,10 @@
 
 Este proyecto implementa un CV de una sola página utilizando HTML semántico, siguiendo las especificaciones de [roadmap.sh](https://roadmap.sh/projects/single-page-cv).
 
+## 📁 Repositorio
+
+**URL del Repositorio:** [https://github.com/YoandryF/singlePage-CV.git](https://github.com/YoandryF/singlePage-CV.git)
+
 ## Características
 
 - **HTML Semántico**: Estructura clara y significativa utilizando etiquetas HTML apropiadas
